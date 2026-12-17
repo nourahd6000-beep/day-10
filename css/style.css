@@ -1,0 +1,49 @@
+body{
+    background-color: #f2f5ee;
+}
+
+h1{
+    color: rgb(139, 165, 108);
+    font-style: oblique;
+    
+}
+
+p{
+    color: rgb(139, 165, 108);
+    font-family: 'Times New Roman', Times, serif;
+}
+
+a{
+    color: rgb(139, 165, 108);
+    
+}
+
+href{
+    color: rgb(139, 165, 108);
+   
+}
+
+.card{
+    background-color: rgb(92, 117, 87);
+    padding: 9px;
+    border-radius: 10px;
+
+}
+
+#main-title{
+    color:rgb(92, 117, 87);
+    text-transform: uppercase;
+    text-decoration: solid;
+    
+}
+
+h1, h2, h3{
+    font-family: 'Times New Roman', Times, serif;
+    color: rgb(139, 165, 108);
+}
+
+nav a{
+    font-weight: bold;
+    margin-right: 12px;
+}
+
